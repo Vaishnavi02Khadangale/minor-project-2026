@@ -1,0 +1,9 @@
+flask
+flask-cors
+gunicorn
+firebase-admin
+scikit-learn
+joblib
+pandas
+numpy
+twilio

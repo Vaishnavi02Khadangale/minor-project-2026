@@ -1,0 +1,30 @@
+{
+  "patient_father_abc": {
+    "profile": {
+      "name": "John Doe (Demo)",
+      "age": 72,
+      "condition": "Post-operative monitoring",
+      "primaryCaretaker": "nurse@test.com"
+    },
+    "vitals": {
+      "heartRate": 82,
+      "spO2": 97,
+      "temperature": 37.1,
+      "status": "Normal"
+    }
+  },
+  "patient_mother_xyz": {
+    "profile": {
+      "name": "Jane Smith (Demo)",
+      "age": 68,
+      "condition": "COPD Management",
+      "primaryCaretaker": "nurse@test.com"
+    },
+    "vitals": {
+      "heartRate": 91,
+      "spO2": 94,
+      "temperature": 36.8,
+      "status": "Check"
+    }
+  }
+}

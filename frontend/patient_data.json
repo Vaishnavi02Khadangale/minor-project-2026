@@ -1,0 +1,45 @@
+{
+  "patients": {
+    "patient_abc_123": {
+      "profile": {
+        "name": "John Doe (Test Patient)",
+        "age": 72,
+        "condition": "Post-operative monitoring"
+      },
+      "caregivers": {
+        "sms_nurse": "+15551234567",
+        "sms_family": "+15559876543"
+      },
+      "vitals": {
+        "timestamp": 1678886400000,
+        "heartRate": 82,
+        "spO2": 97,
+        "temperature": 37.1,
+        "fallDetected": false,
+        "ivLevel": 80,
+        "status": "Normal"
+      },
+      "history": {}
+    },
+    "patient_xyz_789": {
+      "profile": {
+        "name": "Jane Smith (Test Patient)",
+        "age": 68,
+        "condition": "COPD Management"
+      },
+      "caregivers": {
+        "sms_nurse": "+15551234567"
+      },
+      "vitals": {
+        "timestamp": 1678886500000,
+        "heartRate": 91,
+        "spO2": 94,
+        "temperature": 36.8,
+        "fallDetected": false,
+        "ivLevel": 20,
+        "status": "Check"
+      },
+      "history": {}
+    }
+  }
+}

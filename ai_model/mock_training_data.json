@@ -1,0 +1,12 @@
+[
+  { "heartRate": 75, "spO2": 98, "temperature": 36.8 },
+  { "heartRate": 72, "spO2": 99, "temperature": 37.0 },
+  { "heartRate": 78, "spO2": 97, "temperature": 36.9 },
+  { "heartRate": 76, "spO2": 98, "temperature": 37.1 },
+  { "heartRate": 73, "spO2": 98, "temperature": 36.8 },
+  { "heartRate": 80, "spO2": 97, "temperature": 37.0 },
+  { "heartRate": 74, "spO2": 99, "temperature": 36.9 },
+  { "heartRate": 77, "spO2": 98, "temperature": 36.8 },
+  { "heartRate": 75, "spO2": 97, "temperature": 37.0 },
+  { "heartRate": 72, "spO2": 98, "temperature": 37.1 }
+]

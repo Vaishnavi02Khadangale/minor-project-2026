@@ -1,0 +1,25 @@
+[Unit]
+Description=MediSense AI – Flask ML Backend
+After=network.target
+
+[Service]
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/medisense/backend
+ExecStart=/home/ubuntu/medisense/backend/venv/bin/gunicorn \
+    --workers 1 \
+    --threads 4 \
+    --bind 127.0.0.1:5003 \
+    --timeout 120 \
+    --preload \
+    app:app
+Restart=always
+RestartSec=5
+
+# Set these environment variables in systemd override or systemctl set-environment
+# Environment="TWILIO_SID=your_twilio_sid"
+# Environment="TWILIO_TOKEN=your_twilio_token"
+# Environment="TWILIO_PHONE=your_twilio_phone"
+
+[Install]
+WantedBy=multi-user.target

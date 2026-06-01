@@ -1,0 +1,11 @@
+{
+    "heartRate": 110,
+    "spo2": 98,
+    "temperature": 37.0,
+    "activity": 0.5,
+    "weight": 70,
+    "status": "Normal",
+    "timestamp": {
+        ".sv": "timestamp"
+    }
+}
